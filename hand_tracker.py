@@ -9,7 +9,7 @@ import mediapipe as mp
 
 
 class HandTracker:
-    def __init__(self, max_hands=2, detection_conf=0.6, tracking_conf=0.6):
+    def __init__(self, max_hands=2, detection_conf=0.5, tracking_conf=0.5):
         self._mp_hands = mp.solutions.hands
         self._hands = self._mp_hands.Hands(
             max_num_hands=max_hands,
